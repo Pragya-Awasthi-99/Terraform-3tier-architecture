@@ -1,0 +1,14 @@
+variable "vpc_cidr" { type = string }
+variable "public_subnets" { type = list(string) }
+variable "private_subnets" { type = list(string) }
+variable "azs" { type = list(string) }
+variable "web_port" { default = 80 }
+variable "app_port" { default = 8080 }
+variable "db_port" { default = 3306 }
+variable "tcp_protocol" { default = "tcp" }
+variable "all_protocol" { default = "-1" }
+variable "open_cidr" { default = "0.0.0.0/0" }
+variable "web_sg_name" { default = "web-sg" }
+variable "web_alb_sg_name" { default = "webalb-sg" }
+variable "app_sg_name" { default = "app-sg" }
+variable "db_sg_name" { default = "db-sg" }
